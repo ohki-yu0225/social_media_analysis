@@ -4,7 +4,7 @@
 
 ## 演習内容
 
-1. 基礎データ分析演習
+1. [基礎データ分析演習](https://colab.research.google.com/github/ohki-yu0225/social_media_analysis/blob/5f47da17c718781c8d5488c1142cf33ea635eafb/basic_data_analysis.ipynb)
 2. ネットワーク分析演習
 3. テキスト分析演習
 
@@ -18,7 +18,7 @@
 - 対象期間：2017〜2025年（2020・2021年を除く）
 - 抽出条件：対象期間を通じてJ1に所属していた9チームのホーム試合
 
-### [congress_network.graphml](./congress_network/congress_network.graphml)
+### congress_network.graphml
 
 This file contains modified data originally released under the MIT License.
 
