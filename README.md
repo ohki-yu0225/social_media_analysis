@@ -1,12 +1,27 @@
 # social_media_analysis
+# social_media_analysis
 
-早稲田大学ソーシャルメディア論 ソーシャルメディア分析・入門 データ分析演習用コード
+早稲田大学「ソーシャルメディア論」ソーシャルメディア分析・入門 データ分析演習用リポジトリ
+
+## 演習内容
 
 1. 基礎データ分析演習
 2. ネットワーク分析演習
 3. テキスト分析演習
 
-This repository includes modified data originally released under the MIT License.
+## 使用データの出典・ライセンス
 
-Original copyright:
-Copyright (c) 2023 Gina Sprint
+### 2017-2025年J1試合記録_9チーム.csv
+
+本データは，Jリーグ公式サイト「J.LEAGUE Data Site」の[試合記録・データ検索](https://data.j-league.or.jp/SFMS01/)から取得したJ1リーグの試合記録を加工したものである。
+
+- 取得元：https://data.j-league.or.jp/SFMS01/
+- 対象期間：2017〜2025年（2020・2021年を除く）
+- 抽出条件：対象期間を通じてJ1に所属していた9チームのホーム試合
+
+### [congress_network.graphml](./congress_network/congress_network.graphml)
+
+This file contains modified data originally released under the MIT License.
+
+Original copyright: Copyright (c) 2023 Gina Sprint
+
