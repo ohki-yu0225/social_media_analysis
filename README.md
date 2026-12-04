@@ -1,5 +1,4 @@
 # social_media_analysis
-# social_media_analysis
 
 早稲田大学「ソーシャルメディア論」ソーシャルメディア分析・入門 データ分析演習用リポジトリ
 
