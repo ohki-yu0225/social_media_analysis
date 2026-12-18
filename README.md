@@ -6,7 +6,7 @@
 
 1. [基礎データ分析演習](https://colab.research.google.com/github/ohki-yu0225/social_media_analysis/blob/5f47da17c718781c8d5488c1142cf33ea635eafb/basic_data_analysis.ipynb)（[解答](https://colab.research.google.com/github/ohki-yu0225/social_media_analysis/blob/main/basic_data_analysis_ans.ipynb)）
 2. [ネットワーク分析演習](https://colab.research.google.com/github/ohki-yu0225/social_media_analysis/blob/main/network_analysis.ipynb)（[解答](https://colab.research.google.com/github/ohki-yu0225/social_media_analysis/blob/main/network_analysis_ans.ipynb)）
-3. [テキスト分析演習](https://colab.research.google.com/github/ohki-yu0225/social_media_analysis/blob/main/text_analysis.ipynb)([解答](https://colab.research.google.com/github/ohki-yu0225/social_media_analysis/blob/main/text_analysis_ans.ipynb))
+3. [テキスト分析演習](https://colab.research.google.com/github/ohki-yu0225/social_media_analysis/blob/main/text_analysis.ipynb)（[解答](https://colab.research.google.com/github/ohki-yu0225/social_media_analysis/blob/main/text_analysis_ans.ipynb)）
 
 ## 使用データの出典・ライセンス
 
